@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Terraform local files & states
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars.json
+**/.terraform.lock.hcl
+
+# Environment & Secret files
+.env
+.env.*
+
+# OS / Editor junk
+.DS_Store
+*.log
